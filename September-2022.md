@@ -1,10 +1,10 @@
 ## Songs
 
 - [[Lola]]
-- [All day and all the night](/SetListFiles/AllDayAndAllTheNight.md)
-- [A well respected man](/SetListFiles/AWellRespectedMan.md)
-- [I'm not like everybody else](/ImNotLikeEverybodyElse.md)
-- [Do It Again](/SetListFiles/DoItAgain.md)
-- [Destroyer](/SetListFiles/Destroyer.md)
-- [You Really Got Me](/SetListFiles/YouReallyGotMe.md)
-- [Rock N Roll Fantasy](/SetListFiles/RockNRollFantasy.md)
+- [[All day and all the night]]
+- [[A well respected man]](
+- [[I'm not like everybody else]]
+- [[Do It Again]]
+- [[Destroyer]]
+- [[You Really Got Me]]
+- [[Rock N Roll Fantasy]]
