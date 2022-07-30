@@ -41,7 +41,5 @@ All day and all of the night
 ### Chorus
 - C -> D, D -> C, C -> FFF, C
 
-### Bridge
+### Bridge 2
 - F, C
-
-
