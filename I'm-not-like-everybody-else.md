@@ -34,7 +34,7 @@ And I won't say that I feel fine like everybody else
 'Cause I'm not like everybody else  
 I'm not like everybody else  
 
-Like everybody else 
+Like everybody else  
 Like everybody else  
 Like everybody else  
 Like everybody else  
