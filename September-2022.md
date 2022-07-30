@@ -1,6 +1,6 @@
 ## Songs
 
-- [Lola](/SetListFiles/Lola.md)
+- [[Lola]]
 - [All day and all the night](/SetListFiles/AllDayAndAllTheNight.md)
 - [A well respected man](/SetListFiles/AWellRespectedMan.md)
 - [I'm not like everybody else](/ImNotLikeEverybodyElse.md)
