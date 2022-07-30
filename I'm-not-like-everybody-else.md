@@ -47,10 +47,10 @@ There's one thing that I will say to you
 I'm not like everybody else  
 I'm not like everybody else  
 I'm not like everybody else  
-I'm not like everybody else 
+I'm not like everybody else  
 
-And I don't wanna ball about like everybody else 
-And I don't wanna live my life like everybody else 
+And I don't wanna ball about like everybody else  
+And I don't wanna live my life like everybody else  
 And I don't wanna spend my time like everybody else  
 
 'Cause I'm not like everybody else  
