@@ -5,7 +5,7 @@ And make out a smile, though I wear a frown
 And I'm not gonna take it all lying down  
 'Cause once I get started I go to town  
 
-'Cause I'm not like everybody else 
+'Cause I'm not like everybody else  
 I'm not like everybody else  
 I'm not like everybody else  
 I'm not like everybody else  
@@ -31,7 +31,7 @@ And I don't wanna ball about like everybody else
 And I don't wanna live my life like everybody else  
 And I won't say that I feel fine like everybody else  
 
-'Cause I'm not like everybody else 
+'Cause I'm not like everybody else  
 I'm not like everybody else  
 
 Like everybody else 
@@ -51,7 +51,7 @@ I'm not like everybody else
 
 And I don't wanna ball about like everybody else 
 And I don't wanna live my life like everybody else 
-And I don't wanna spend my time like everybody else 
+And I don't wanna spend my time like everybody else  
 
 'Cause I'm not like everybody else  
 I'm not like everybody else  
