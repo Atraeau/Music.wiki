@@ -8,4 +8,3 @@
 - [[Destroyer]]
 - [[You Really Got Me]]
 - [[Rock N Roll Fantasy]]
-- [[Better Things]]
