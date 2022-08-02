@@ -1,6 +1,8 @@
 ## Lyrics
 
+D
 Standing in the middle of nowhere  
+D
 Wondering how to begin  
 Lost between tomorrow and yesterday  
 Between now and then  
@@ -37,3 +39,14 @@ Back where you started, here we go round again
 Day after day I get up and I say, do it agaiiinnn  
 Do it again  
 Day after day I get up and I say, do it again  
+
+## Chords
+
+### Verse 1
+D, D, C, G
+
+### Chorus 1
+A DD GG AA
+
+### Chorus 2
+D, C, G
