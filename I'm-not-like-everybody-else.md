@@ -64,19 +64,19 @@ Like everybody else
 ## Chords
 
 ### Intro
-Am
+- Am
 
 ### Verse
-G, D, Am, Em  
+- G, D, Am, Em  
 
 ### Chorus 1  
-Em, D, Am, Em  
+- Em, D, Am, Em  
 
 ### Chorus 2
-Em, D, A  
+- Em, D, A  
 
 ### Chrous 3  
-Asus2, Em, Asus2, Em  
+- Asus2, Em, Asus2, Em  
 
 ### Bridge
-Em
+- Em
