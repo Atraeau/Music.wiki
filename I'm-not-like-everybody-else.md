@@ -63,14 +63,14 @@ Like everybody else
 
 ## Chords
 
-Intro:
+### Intro
 Am
 
-Verse 1:  
+### Verse
 G, D, Am, Em  
 
-Chorus 1:  
+### Chorus 1  
 Em, D, Am, Em  
 
-Chrous 2:  
+### Chrous 2:  
 Asus2, Em, Asus2, Em  
