@@ -60,3 +60,15 @@ Like everybody else (like everybody else)
 Like everybody else (like everybody else)  
 Like everybody else (like everybody else)  
 Like everybody else  
+
+Intro:
+Am
+
+Verse 1:  
+G, D, Am, Em  
+
+Chorus 1:  
+Em, D, Am, Em  
+
+Chrous 2:  
+Asus2, Em, Asus2, Em  
