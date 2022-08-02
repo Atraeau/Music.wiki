@@ -1,10 +1,12 @@
 ## Lyrics
 
+### Verse
 I won't take all that they hand me down  
 And make out a smile, though I wear a frown  
 And I'm not gonna take it all lying down  
 'Cause once I get started I go to town  
 
+### Chorus
 'Cause I'm not like everybody else  
 I'm not like everybody else  
 I'm not like everybody else  
@@ -72,5 +74,11 @@ G, D, Am, Em
 ### Chorus 1  
 Em, D, Am, Em  
 
-### Chrous 2:  
+### Chorus 2
+Em, D, A  
+
+### Chrous 3  
 Asus2, Em, Asus2, Em  
+
+### Bridge
+Em
