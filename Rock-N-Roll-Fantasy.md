@@ -55,16 +55,16 @@ Don't want to spend my life, living in a rock 'n' roll fantasy
 
 ### Verse 1
 
-Dm, F, Dm F
+- Dm, F, Dm F
 
 ### Verse 2
 
-Dm, Gm, Am, C, F
+- Dm, Gm, Am, C, F
 
 ### Verse 3
 
-Gm, Am, Bb, C, Dm, F
+- Gm, Am, Bb, C, Dm, F
 
 ### Chorus
 
-C, Bb, Dm, F
+- C, Bb, Dm, F
