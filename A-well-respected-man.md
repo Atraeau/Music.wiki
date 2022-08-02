@@ -62,10 +62,10 @@ Doing the best things so conservatively.
 ## Chords
 
 ### Intro
-G
+- G
 
 ### Verse 1 / Chorus 1
-C, C/B, Am
+- C, C/B, Am
 
 ### Chorus 2
-F, Em, F, D, G G/C G
+- F, Em, F, D, G G/C G
