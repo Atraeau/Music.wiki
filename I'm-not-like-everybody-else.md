@@ -61,7 +61,7 @@ Like everybody else (like everybody else)
 Like everybody else (like everybody else)  
 Like everybody else  
 
-##Chords:
+## Chords:
 
 Intro:
 Am
