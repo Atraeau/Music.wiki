@@ -43,10 +43,10 @@ Day after day I get up and I say, do it again
 ## Chords
 
 ### Verse 1
-D, D, C, G
+- D, D, C, G
 
 ### Chorus 1
-A DD GG AA
+- A DD GG AA
 
 ### Chorus 2
-D, C, G
+- D, C, G
