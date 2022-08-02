@@ -62,6 +62,17 @@ Paranoia, the destroyer
 ## Chords
 
 ### Intro
-A G C A
 
+A, G, C, A
 
+### Verse
+
+A, G, C, A
+
+### Chorus
+
+EBEB DADA
+
+### Interlude
+
+C, D 
