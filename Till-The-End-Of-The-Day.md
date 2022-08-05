@@ -5,6 +5,7 @@ From the moment I rise
 Feel good from morning  
 Till the end of the day  
 Till the end of the day  
+
 Yeah, you and me  
 We live this life  
 From when we get up  
